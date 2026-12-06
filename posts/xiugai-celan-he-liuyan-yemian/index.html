@@ -95,7 +95,7 @@
   "keywords": [
     
   ],
-  "articleBody": "惊觉最近篇篇都是很多废话的长文，所以赶紧插一篇比较短的平衡平衡，免得首页太夸张。\n在晚上修改了留言页面，实现了隐藏表情的功能，这样不会有人再抱怨一大堆表情碍眼了吧？\n侧栏上的 Live Search\n可能有的人不会用（有时候最后要加个空格才有反应），而且响应速度也慢，所以把系统自带的搜索框又弄回来了。两者并存，任君选择。\nTechnorati 搜索因为 GFW\n的关系对大多数人实用价值不大，包括我自己也很少用，所以从侧栏上去掉了。\n",
+  "articleBody": "惊觉最近篇篇都是很多废话的长文，所以赶紧插一篇比较短的平衡平衡，免得首页太夸张。\n在晚上修改了留言页面，实现了隐藏表情的功能，这样不会有人再抱怨一大堆表情碍眼了吧？\n侧栏上的 Live Search 可能有的人不会用（有时候最后要加个空格才有反应），而且响应速度也慢，所以把系统自带的搜索框又弄回来了。两者并存，任君选择。\nTechnorati 搜索因为 GFW 的关系对大多数人实用价值不大，包括我自己也很少用，所以从侧栏上去掉了。\n",
   "wordCount" : "189",
   "inLanguage": "en",
   "datePublished": "2006-12-11T16:27:47Z",
@@ -150,6 +150,9 @@
                     <span>mail</span>
                 </a>
             </li>
+            <li>
+              <span id="translate"></span>
+            </li>
         </ul>
     </nav>
 </header>
@@ -168,10 +171,8 @@
 
   <div class="post-content"><p>惊觉最近篇篇都是很多废话的长文，所以赶紧插一篇比较短的平衡平衡，免得首页太夸张。</p>
 <p>在晚上修改了留言页面，实现了隐藏表情的功能，这样不会有人再抱怨一大堆表情碍眼了吧？</p>
-<p>侧栏上的 Live Search<br>
-可能有的人不会用（有时候最后要加个空格才有反应），而且响应速度也慢，所以把系统自带的搜索框又弄回来了。两者并存，任君选择。<br>
-Technorati 搜索因为 GFW<br>
-的关系对大多数人实用价值不大，包括我自己也很少用，所以从侧栏上去掉了。</p>
+<p>侧栏上的 Live Search 可能有的人不会用（有时候最后要加个空格才有反应），而且响应速度也慢，所以把系统自带的搜索框又弄回来了。两者并存，任君选择。<br>
+Technorati 搜索因为 GFW 的关系对大多数人实用价值不大，包括我自己也很少用，所以从侧栏上去掉了。</p>
 
 
   </div>
@@ -182,8 +183,6 @@ Technorati 搜索因为 GFW<br>
   <footer class="post-footer">
     <ul class="post-tags">
       
-        
-          <a href="/categories/wordpress">WordPress</a>
         
           <a href="/categories/%E5%A4%A7%E6%9D%82%E7%83%A9">大杂烩</a>
         
@@ -227,6 +226,28 @@ Technorati 搜索因为 GFW<br>
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      translate.selectLanguageTag.languages = 'english,chinese_traditional,japanese,korean,french,spanish';
+      translate.service.use('client.edge'); 
+      translate.listener.start(); 
+      translate.execute();
+    </script>
+
+    
+    <script src="/js/pangu.umd.min.js"></script>
+    <script>
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => pangu.autoSpacePage());
+      } else {
+        
+        pangu.autoSpacePage();
+      }
+    </script>
+
+    
       <script type="text/javascript">
       var sc_project=12868824; 
       var sc_invisible=1; 

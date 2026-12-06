@@ -150,6 +150,9 @@
                     <span>mail</span>
                 </a>
             </li>
+            <li>
+              <span id="translate"></span>
+            </li>
         </ul>
     </nav>
 </header>
@@ -256,6 +259,28 @@ AI将会淘汰单纯在象牙塔中生产论文的数学家，剩下的数学家
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      translate.selectLanguageTag.languages = 'english,chinese_traditional,japanese,korean,french,spanish';
+      translate.service.use('client.edge'); 
+      translate.listener.start(); 
+      translate.execute();
+    </script>
+
+    
+    <script src="/js/pangu.umd.min.js"></script>
+    <script>
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => pangu.autoSpacePage());
+      } else {
+        
+        pangu.autoSpacePage();
+      }
+    </script>
+
+    
       <script type="text/javascript">
       var sc_project=12868824; 
       var sc_invisible=1; 

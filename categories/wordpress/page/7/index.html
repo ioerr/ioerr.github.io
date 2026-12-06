@@ -95,6 +95,9 @@
                     <span>mail</span>
                 </a>
             </li>
+            <li>
+              <span id="translate"></span>
+            </li>
         </ul>
     </nav>
 </header>
@@ -112,18 +115,6 @@
     </a>
   </h1>
 </header>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">准备升级 WordPress 2.0
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>因为安装 Ultimate Tag Warrior 的时候受了打击，所以下定决心把“滞销书”一次升级到 WordPress 2.0 版本，如果这几天 blog 无法访问，说明正在升级，或者升级失败，或者恢复失败… Orz...</p>
-  </div>
-  <footer class="entry-footer"><span title='2006-01-12 11:40:31 +0000 +0000'>2006-1-12</span></footer>
-  <a class="entry-link" aria-label="post link to 准备升级 WordPress 2.0" href="https://ioerr.github.io/posts/zhunbei-shengji-wordpress-2/"></a>
-</article>
 
 <article class="post-entry tag-entry"> 
   <header class="entry-header">
@@ -172,6 +163,18 @@
   <footer class="entry-footer"><span title='2005-11-13 13:09:54 +0000 +0000'>2005-11-13</span></footer>
   <a class="entry-link" aria-label="post link to SearchNow" href="https://ioerr.github.io/posts/searchnow/"></a>
 </article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Better Feed
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>昨天试着安装了 BetterFeed 这个 WordPress 插件，现在在 RSS Feed 中应该已经可以看到效果了。如果你觉得有用，可以到这里下载并安装，装好之后到 Plugins - Plugin Editor 界面中按照自己的意愿...</p>
+  </div>
+  <footer class="entry-footer"><span title='2005-10-31 01:29:46 +0000 +0000'>2005-10-31</span></footer>
+  <a class="entry-link" aria-label="post link to Better Feed" href="https://ioerr.github.io/posts/better-feed/"></a>
+</article>
 <footer class="page-footer">
   <nav class="pagination">
     <a class="prev" href="https://ioerr.github.io/categories/wordpress/page/6/">
@@ -197,6 +200,28 @@
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      translate.selectLanguageTag.languages = 'english,chinese_traditional,japanese,korean,french,spanish';
+      translate.service.use('client.edge'); 
+      translate.listener.start(); 
+      translate.execute();
+    </script>
+
+    
+    <script src="/js/pangu.umd.min.js"></script>
+    <script>
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => pangu.autoSpacePage());
+      } else {
+        
+        pangu.autoSpacePage();
+      }
+    </script>
+
+    
       <script type="text/javascript">
       var sc_project=12868824; 
       var sc_invisible=1; 

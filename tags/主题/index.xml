@@ -47,7 +47,7 @@
       <guid>https://ioerr.github.io/posts/cong-wordpress-qianyi-dao-hugo/</guid>
       <description>虽然在 Weblogs.us 驻留了很久，但不免还是担心万一有一天停止提供这么好的服务了，要如何快速迁移网站。 而且最近几年用静态网站写 blog 的风潮越来越流行，总想着可</description>
       <content:encoded><![CDATA[<p>虽然在 Weblogs.us 驻留了很久，但不免还是担心万一有一天停止提供这么好的服务了，要如何快速迁移网站。<br>
-而且最近几年用静态网站写 blog 的风潮越来越流行，总想着可以尝试一把。\</p>
+而且最近几年用静态网站写 blog 的风潮越来越流行，总想着可以尝试一把。</p>
 <p>最开始是考察了最流行基于 Ruby 的 Jekyll 和 Octopress，然后是基于 Python 的 Pelican 和基于 node.js 的 Hexo。<br>
 选择很多，主题也很丰富，然而实在不喜欢脚本语言折腾安装部署环境的操作。<br>
 就算已经安装了环境，还要考虑更换电脑之后如何重新配置，或者做绿色便携改造。<br>
@@ -62,16 +62,16 @@
 <li>导出和转换 WordPress 的内容</li>
 </ul>
 <p>如果你运气够好，可以安装直接导入的插件：<a href="https://github.com/SchumacherFM/wordpress-to-hugo-exporter">wordpress-to-hugo-exporter </a>。<br>
-然后从 WordPress 的管理面板 Tool 菜单中直接导出可以用于 Hugo 的内容。\</p>
-<p>或者也可以用 <a href="https://github.com/SenjinDarashiva/JekyllToHugo">JekyllToHugo</a> 加 <a href="https://github.com/coderzh/ConvertToHugo">ConvertToHugo</a> 的组合搞定。\</p>
-<p>然而悲剧的是，Weblogs.us 可以安装以上插件，却在导出时报权限不足：failed to open dir: Permission denied <br>
+然后从 WordPress 的管理面板 Tool 菜单中直接导出可以用于 Hugo 的内容。</p>
+<p>或者也可以用 <a href="https://github.com/SenjinDarashiva/JekyllToHugo">JekyllToHugo</a> 加 <a href="https://github.com/coderzh/ConvertToHugo">ConvertToHugo</a> 的组合搞定。</p>
+<p>然而悲剧的是，Weblogs.us 可以安装以上插件，却在导出时报权限不足：failed to open dir: Permission denied<br>
 推测与 Weblogs.us 的服务器设置有关，不想麻烦服务方帮忙，于是只能另想办法。</p>
 <p>最终还是用 WordPress 自带的导出功能，导出所有内容的 XML 文件。<br>
 然后结合 Python 脚本 <a href="https://github.com/thomasf/exitwp">Exitwp</a> 转换为 Jekyll 适用的内容。<br>
 注意，Exitwp 我是在 Ubuntu 下安装使用的，具体参考作者的文档。<br>
 如果遇到解析出错的情况，比如我遇到无法正确处理包含以下内容的部分：<br>
 <code>&lt;atom:link rel=&quot;hub&quot; href=&quot;http://pubsubhubbub.appspot.com&quot;/&gt;&lt;atom:link rel=&quot;hub&quot; href=&quot;http://pubsubhubbub.superfeedr.com&quot;/&gt;</code><br>
-直接删除再试就可以了。\</p>
+直接删除再试就可以了。</p>
 <ul>
 <li>折腾 Markdown 内容</li>
 </ul>
@@ -96,7 +96,7 @@ done
 <li>选择 Hugo 模板</li>
 </ul>
 <p>Hugo 官方站点有少量<a href="http://themes.gohugo.io/">模板演示</a>，不少是从 Jekyll 的模板改的。<br>
-美观的模板有不少，但要找到既好看又符合功能需求的就比较困难了。\</p>
+美观的模板有不少，但要找到既好看又符合功能需求的就比较困难了。</p>
 <p>比如我的要求是：</p>
 <ol>
 <li>简洁风格；</li>
@@ -115,8 +115,8 @@ done
 </ul>
 <p>因为一切以偷懒为目标，所以为了减少麻烦，申请的是用户或组织模式的 Github Pages。<br>
 操作步骤参考<a href="https://pages.github.com/">官方文档</a>就成。</p>
-<p>然而，因为主题中引用了 Font Awesome 字体，在默认限制 icon font 跨域访问的 Firefox 下会报错：<br>
-<code>已阻止交叉源请求：同源策略不允许读取...上的远程资源。可以将资源移动到相同的域名上或者启用 CORS 来解决这个问题。</code></p>
+<p>然而，因为主题中引用了 Font Awesome 字体，在默认限制 icon font 跨域访问的 Firefox 下会报错：</p>
+<p><code>已阻止交叉源请求：同源策略不允许读取...上的远程资源。可以将资源移动到相同的域名上或者启用 CORS 来解决这个问题。</code></p>
 <p>最省事的方法，就是将网络字体下载下来，合并在主题中，同时更改 CSS 中相应的地址为本地相对地址。</p>
 <p>一切就绪之后，用 Hugo 命令生成静态网页。<br>
 像这个 blog 有1000多篇文章，900多个标签，15个类别，生成的静态网站体积也有好几十 MB…<br>

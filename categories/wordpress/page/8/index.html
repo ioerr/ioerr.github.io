@@ -95,6 +95,9 @@
                     <span>mail</span>
                 </a>
             </li>
+            <li>
+              <span id="translate"></span>
+            </li>
         </ul>
     </nav>
 </header>
@@ -112,18 +115,6 @@
     </a>
   </h1>
 </header>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">Better Feed
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>昨天试着安装了 BetterFeed 这个 WordPress 插件，现在在 RSS Feed 中应该已经可以看到效果了。如果你觉得有用，可以到这里下载并安装，装好之后到 Plugins - Plugin Editor 界面中按照自己的意愿...</p>
-  </div>
-  <footer class="entry-footer"><span title='2005-10-31 01:29:46 +0000 +0000'>2005-10-31</span></footer>
-  <a class="entry-link" aria-label="post link to Better Feed" href="https://ioerr.github.io/posts/better-feed/"></a>
-</article>
 
 <article class="post-entry tag-entry"> 
   <header class="entry-header">
@@ -172,6 +163,18 @@
   <footer class="entry-footer"><span title='2005-08-07 06:41:55 +0000 +0000'>2005-8-7</span></footer>
   <a class="entry-link" aria-label="post link to 反向链接" href="https://ioerr.github.io/posts/fanxiang-lianjie/"></a>
 </article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Auto Link 插件
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>DoNews、mBlogger 的 .Text 系统中有一个很实用的功能，就是“关键字”，即，你在后台定义关键字及其对应的链接地址，则在 blog 内容中出现该关键...</p>
+  </div>
+  <footer class="entry-footer"><span title='2005-07-20 16:11:43 +0000 +0000'>2005-7-20</span></footer>
+  <a class="entry-link" aria-label="post link to Auto Link 插件" href="https://ioerr.github.io/posts/auto-link-chajian/"></a>
+</article>
 <footer class="page-footer">
   <nav class="pagination">
     <a class="prev" href="https://ioerr.github.io/categories/wordpress/page/7/">
@@ -197,6 +200,28 @@
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      translate.selectLanguageTag.languages = 'english,chinese_traditional,japanese,korean,french,spanish';
+      translate.service.use('client.edge'); 
+      translate.listener.start(); 
+      translate.execute();
+    </script>
+
+    
+    <script src="/js/pangu.umd.min.js"></script>
+    <script>
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => pangu.autoSpacePage());
+      } else {
+        
+        pangu.autoSpacePage();
+      }
+    </script>
+
+    
       <script type="text/javascript">
       var sc_project=12868824; 
       var sc_invisible=1; 
