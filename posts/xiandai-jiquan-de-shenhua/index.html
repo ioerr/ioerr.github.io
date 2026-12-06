@@ -84,7 +84,7 @@
                 </a>
             </li>
             <li>
-              <span id="translate"></span>
+              <a href="javascript:translate.changeLanguage('english');" class="ignore">English</a>
             </li>
         </ul>
     </nav>
@@ -188,7 +188,7 @@
     <script src="/js/translate.js"></script>
     <script>
       translate.language.setLocal('chinese_simplified'); 
-      translate.selectLanguageTag.languages = 'english,chinese_traditional,japanese,korean,french,spanish';
+      
       translate.service.use('client.edge'); 
       translate.listener.start(); 
       translate.execute();
