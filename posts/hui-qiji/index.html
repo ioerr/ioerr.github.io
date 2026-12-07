@@ -150,6 +150,12 @@
                     <span>mail</span>
                 </a>
             </li>
+            
+            
+            
+            <li>
+              <a href="javascript:;" id="toggleLink" class="ignore" onclick="toggleLang()">translate</a>
+            </li>
         </ul>
     </nav>
 </header>
@@ -258,6 +264,30 @@ Blog 文章的机会”这个问题，目前条件下的理想状况就是要比
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      
+      
+      translate.listener.start(); 
+      
+      
+    </script>
+    <script>
+    function toggleLang() {
+      var el = document.getElementById('toggleLink');
+      if (el.dataset.lang === 'en') {
+        translate.reset();
+        el.textContent = 'english';
+        el.dataset.lang = 'zh';
+      } else {
+        translate.changeLanguage('english');
+        el.textContent = 'reset';
+        el.dataset.lang = 'en';
+      }
+    }
+    </script>
+    
     <script src="/js/pangu.umd.min.js"></script>
     <script>
       

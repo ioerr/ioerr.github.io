@@ -95,6 +95,12 @@
                     <span>mail</span>
                 </a>
             </li>
+            
+            
+            
+            <li>
+              <a href="javascript:;" id="toggleLink" class="ignore" onclick="toggleLang()">translate</a>
+            </li>
         </ul>
     </nav>
 </header>
@@ -112,6 +118,18 @@
     </a>
   </h1>
 </header>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">业余弱队踢球指南
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>之所以写这一篇，是因为自己参加过的球队都属于这个档次的，有过不少惨痛经历，所谓久病成良医，看问题也看得比较清楚一点。由于是针对弱队的，自己又...</p>
+  </div>
+  <footer class="entry-footer"><span title='2006-12-05 13:02:27 +0000 +0000'>2006-12-5</span></footer>
+  <a class="entry-link" aria-label="post link to 业余弱队踢球指南" href="https://ioerr.github.io/posts/yeyu-ruodui-tiqiu-zhinan/"></a>
+</article>
 
 <article class="post-entry tag-entry"> 
   <header class="entry-header">
@@ -160,18 +178,6 @@
   <footer class="entry-footer"><span title='2006-10-12 16:57:42 +0000 +0000'>2006-10-12</span></footer>
   <a class="entry-link" aria-label="post link to 一係入，一係唔入" href="https://ioerr.github.io/posts/jathaijap-jathaimjap/"></a>
 </article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">简化操作的足球游戏
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>人一累，连玩实况都觉得累。现在足球游戏的控制越来越复杂，双手握柄所有的按键都可以用到，像我这种键盘手更是容易疲劳。 那么，从简化操作入手，有没...</p>
-  </div>
-  <footer class="entry-footer"><span title='2006-09-09 12:14:43 +0000 +0000'>2006-9-9</span></footer>
-  <a class="entry-link" aria-label="post link to 简化操作的足球游戏" href="https://ioerr.github.io/posts/jianhua-caozuo-de-zuqiu-youxi/"></a>
-</article>
 <footer class="page-footer">
   <nav class="pagination">
     <a class="prev" href="https://ioerr.github.io/categories/%E4%BD%93%E8%82%B2%E8%BF%90%E5%8A%A8/page/14/">
@@ -197,6 +203,30 @@
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      
+      
+      translate.listener.start(); 
+      
+      
+    </script>
+    <script>
+    function toggleLang() {
+      var el = document.getElementById('toggleLink');
+      if (el.dataset.lang === 'en') {
+        translate.reset();
+        el.textContent = 'english';
+        el.dataset.lang = 'zh';
+      } else {
+        translate.changeLanguage('english');
+        el.textContent = 'reset';
+        el.dataset.lang = 'en';
+      }
+    }
+    </script>
+    
     <script src="/js/pangu.umd.min.js"></script>
     <script>
       

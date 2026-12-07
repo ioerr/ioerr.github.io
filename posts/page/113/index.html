@@ -110,6 +110,12 @@
                     <span>mail</span>
                 </a>
             </li>
+            
+            
+            
+            <li>
+              <a href="javascript:;" id="toggleLink" class="ignore" onclick="toggleLang()">translate</a>
+            </li>
         </ul>
     </nav>
 </header>
@@ -127,6 +133,18 @@
     </a>
   </h1>
 </header>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">留言管理系统
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>虽然 IntenseDebate 近期新增了插件功能，已经可以通过插件支持简单的表情，但是自定义表情的路子暂时还是不通，除非自己改一下脚本实现点击表情图片就往 IntenseDebate 留言区插...</p>
+  </div>
+  <footer class="entry-footer"><span title='2009-03-08 15:54:46 +0000 +0000'>2009-3-8</span></footer>
+  <a class="entry-link" aria-label="post link to 留言管理系统" href="https://ioerr.github.io/posts/liuyan-guanli-xitong/"></a>
+</article>
 
 <article class="post-entry"> 
   <header class="entry-header">
@@ -175,18 +193,6 @@
   <footer class="entry-footer"><span title='2009-02-14 18:39:40 +0000 +0000'>2009-2-14</span></footer>
   <a class="entry-link" aria-label="post link to 元宵赏烟花" href="https://ioerr.github.io/posts/yuanxiao-shang-yanhua/"></a>
 </article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">《寻宝》节目
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>昨天看了一下央视经济频道的《寻宝》特别节目的重播（好像这期是在咸宁，起床之后就忘了…），感觉还挺好玩的。 节目的形式是：当地的收藏爱好者们怀揣...</p>
-  </div>
-  <footer class="entry-footer"><span title='2009-02-08 03:06:02 +0000 +0000'>2009-2-8</span></footer>
-  <a class="entry-link" aria-label="post link to 《寻宝》节目" href="https://ioerr.github.io/posts/xunbao-jiemu/"></a>
-</article>
 <footer class="page-footer">
   <nav class="pagination">
     <a class="prev" href="https://ioerr.github.io/posts/page/112/">
@@ -212,6 +218,30 @@
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      
+      
+      translate.listener.start(); 
+      
+      
+    </script>
+    <script>
+    function toggleLang() {
+      var el = document.getElementById('toggleLink');
+      if (el.dataset.lang === 'en') {
+        translate.reset();
+        el.textContent = 'english';
+        el.dataset.lang = 'zh';
+      } else {
+        translate.changeLanguage('english');
+        el.textContent = 'reset';
+        el.dataset.lang = 'en';
+      }
+    }
+    </script>
+    
     <script src="/js/pangu.umd.min.js"></script>
     <script>
       

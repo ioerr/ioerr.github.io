@@ -95,6 +95,12 @@
                     <span>mail</span>
                 </a>
             </li>
+            
+            
+            
+            <li>
+              <a href="javascript:;" id="toggleLink" class="ignore" onclick="toggleLang()">translate</a>
+            </li>
         </ul>
     </nav>
 </header>
@@ -112,6 +118,18 @@
     </a>
   </h1>
 </header>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">法国-英格兰比赛评价
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>北京时间12月11日3点，2022年世界杯1/4决赛，英格兰1:2法国。 首先想到的是2000年欧洲杯西班牙对法国的比赛，过程如出一辙： 齐达内...</p>
+  </div>
+  <footer class="entry-footer"><span title='2022-12-11 00:00:00 +0000 UTC'>2022-12-11</span></footer>
+  <a class="entry-link" aria-label="post link to 法国-英格兰比赛评价" href="https://ioerr.github.io/posts/france-england-bisai-pingjia/"></a>
+</article>
 
 <article class="post-entry tag-entry"> 
   <header class="entry-header">
@@ -160,18 +178,6 @@
   <footer class="entry-footer"><span title='2018-06-30 00:00:00 +0000 UTC'>2018-6-30</span></footer>
   <a class="entry-link" aria-label="post link to 足球比赛的规律" href="https://ioerr.github.io/posts/zuqiu-bisai-de-guilv/"></a>
 </article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">2016年欧洲杯法国队表现短评
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>年纪大了，没法场场熬夜看球，只能看回放加决赛看直播。 这届法国队出征的目的是为2018年世界杯练兵，目标是四强，而且赛前有 Benzema 和 Valbuena 的场外闹剧，有...</p>
-  </div>
-  <footer class="entry-footer"><span title='2016-07-11 08:32:29 +0000 +0000'>2016-7-11</span></footer>
-  <a class="entry-link" aria-label="post link to 2016年欧洲杯法国队表现短评" href="https://ioerr.github.io/posts/2016-nian-ouzhoubei-faguodui-biaoxian-duanping/"></a>
-</article>
 <footer class="page-footer">
   <nav class="pagination">
     <a class="prev" href="https://ioerr.github.io/categories/%E4%BD%93%E8%82%B2%E8%BF%90%E5%8A%A8/page/3/">
@@ -197,6 +203,30 @@
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      
+      
+      translate.listener.start(); 
+      
+      
+    </script>
+    <script>
+    function toggleLang() {
+      var el = document.getElementById('toggleLink');
+      if (el.dataset.lang === 'en') {
+        translate.reset();
+        el.textContent = 'english';
+        el.dataset.lang = 'zh';
+      } else {
+        translate.changeLanguage('english');
+        el.textContent = 'reset';
+        el.dataset.lang = 'en';
+      }
+    }
+    </script>
+    
     <script src="/js/pangu.umd.min.js"></script>
     <script>
       

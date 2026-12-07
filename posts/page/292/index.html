@@ -110,6 +110,12 @@
                     <span>mail</span>
                 </a>
             </li>
+            
+            
+            
+            <li>
+              <a href="javascript:;" id="toggleLink" class="ignore" onclick="toggleLang()">translate</a>
+            </li>
         </ul>
     </nav>
 </header>
@@ -127,6 +133,18 @@
     </a>
   </h1>
 </header>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">浪漫主义
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>《潜流》入手，其中的文章水准有高有低，总体说来还是值得购买的。 很早就看到殷海光的一套文集，印刷、包装都不错，可惜票子不够，要节约开支… 上海科...</p>
+  </div>
+  <footer class="entry-footer"><span title='2004-09-05 13:57:55 +0000 +0000'>2004-9-5</span></footer>
+  <a class="entry-link" aria-label="post link to 浪漫主义" href="https://ioerr.github.io/posts/langmanzhuyi/"></a>
+</article>
 
 <article class="post-entry"> 
   <header class="entry-header">
@@ -150,18 +168,6 @@
   </div>
   <footer class="entry-footer"><span title='2004-08-31 13:24:45 +0000 +0000'>2004-8-31</span></footer>
   <a class="entry-link" aria-label="post link to Blog 是不可“转让”的" href="https://ioerr.github.io/posts/blog-shi-buke-zhuanrang-de/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">刍狗 \#2
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>继续来说《刍狗》这部片子。 男主人公 David Samner 在片中的表现一般被视为“懦弱”和“迟疑”。对 Amy 妨碍他的工作心里有意见，却迟迟没有很好的沟通；对 Charlie 等人拖...</p>
-  </div>
-  <footer class="entry-footer"><span title='2004-08-29 12:54:06 +0000 +0000'>2004-8-29</span></footer>
-  <a class="entry-link" aria-label="post link to 刍狗 \#2" href="https://ioerr.github.io/posts/chugou-2/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">
@@ -188,6 +194,30 @@
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      
+      
+      translate.listener.start(); 
+      
+      
+    </script>
+    <script>
+    function toggleLang() {
+      var el = document.getElementById('toggleLink');
+      if (el.dataset.lang === 'en') {
+        translate.reset();
+        el.textContent = 'english';
+        el.dataset.lang = 'zh';
+      } else {
+        translate.changeLanguage('english');
+        el.textContent = 'reset';
+        el.dataset.lang = 'en';
+      }
+    }
+    </script>
+    
     <script src="/js/pangu.umd.min.js"></script>
     <script>
       

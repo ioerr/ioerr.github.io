@@ -110,6 +110,12 @@
                     <span>mail</span>
                 </a>
             </li>
+            
+            
+            
+            <li>
+              <a href="javascript:;" id="toggleLink" class="ignore" onclick="toggleLang()">translate</a>
+            </li>
         </ul>
     </nav>
 </header>
@@ -127,6 +133,18 @@
     </a>
   </h1>
 </header>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Minimore
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>抽空改了个极简风格的主题 mnmlist。 原主题：mnmlist v1 原作者： Leo Babauta 原作者地址： http://mnmlist.com 原作主题地址： http://mnmlist.com/theme 修改主题：minimore 修改者：...</p>
+  </div>
+  <footer class="entry-footer"><span title='2013-08-02 17:10:16 +0000 +0000'>2013-8-2</span></footer>
+  <a class="entry-link" aria-label="post link to Minimore" href="https://ioerr.github.io/posts/minimore/"></a>
+</article>
 
 <article class="post-entry"> 
   <header class="entry-header">
@@ -200,6 +218,30 @@
         <path d="M12 6H0l6-6z" />
     </svg>
 </a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      
+      
+      translate.listener.start(); 
+      
+      
+    </script>
+    <script>
+    function toggleLang() {
+      var el = document.getElementById('toggleLink');
+      if (el.dataset.lang === 'en') {
+        translate.reset();
+        el.textContent = 'english';
+        el.dataset.lang = 'zh';
+      } else {
+        translate.changeLanguage('english');
+        el.textContent = 'reset';
+        el.dataset.lang = 'en';
+      }
+    }
+    </script>
+    
     <script src="/js/pangu.umd.min.js"></script>
     <script>
       
