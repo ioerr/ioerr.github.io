@@ -2,13 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ioerr.github.io/posts/ai-jiezhi-idearing/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://ioerr.github.io/categories/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ioerr.github.io/posts/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ioerr.github.io/tags/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ioerr.github.io/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ioerr.github.io/tags/%E5%BD%95%E9%9F%B3/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ioerr.github.io/tags/%E6%88%92%E6%8C%87/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ioerr.github.io/tags/%E6%99%BA%E8%83%BD%E8%AE%BE%E5%A4%87/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ioerr.github.io/tags/%E8%AF%AD%E9%9F%B3%E8%BE%93%E5%85%A5/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ioerr.github.io/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ioerr.github.io/categories/%E8%BD%AF%E7%A1%AC%E6%8C%A8%E8%B8%A2/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ioerr.github.io/posts/ai-shidai-de-pajinsen-dinglv/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ioerr.github.io/tags/%E5%B8%95%E9%87%91%E6%A3%AE%E5%AE%9A%E5%BE%8B/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ioerr.github.io/tags/%E5%BD%A2%E8%B1%A1/</loc>
@@ -35,7 +65,7 @@
     <loc>https://ioerr.github.io/tags/%E8%87%AA%E7%94%B1/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://ioerr.github.io/</loc>
+    <loc>https://ioerr.github.io/tags/%E8%A7%86%E9%A2%91/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ioerr.github.io/tags/%E9%A9%AC%E6%96%AF%E5%85%8B/</loc>
@@ -57,9 +87,6 @@
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ioerr.github.io/tags/%E8%BD%AF%E4%BB%B6/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ioerr.github.io/categories/%E8%BD%AF%E7%A1%AC%E6%8C%A8%E8%B8%A2/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ioerr.github.io/tags/%E4%B9%90%E8%B6%A3/</loc>
@@ -121,9 +148,6 @@
   </url><url>
     <loc>https://ioerr.github.io/posts/changqi-zhuyi/</loc>
     <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ioerr.github.io/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/</loc>
-    <lastmod>2026-11-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ioerr.github.io/tags/%E4%BB%B7%E5%80%BC/</loc>
     <lastmod>2026-11-21T00:00:00+00:00</lastmod>
@@ -5553,9 +5577,6 @@
     <lastmod>2013-07-09T03:58:06+00:00</lastmod>
   </url><url>
     <loc>https://ioerr.github.io/tags/%E6%89%8B%E8%A1%A8/</loc>
-    <lastmod>2013-07-09T03:58:06+00:00</lastmod>
-  </url><url>
-    <loc>https://ioerr.github.io/tags/%E6%99%BA%E8%83%BD%E8%AE%BE%E5%A4%87/</loc>
     <lastmod>2013-07-09T03:58:06+00:00</lastmod>
   </url><url>
     <loc>https://ioerr.github.io/tags/%E5%85%AC%E5%85%B1%E9%80%89%E6%8B%A9%E7%90%86%E8%AE%BA/</loc>

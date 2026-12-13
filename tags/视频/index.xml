@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>视频 on 读写错误</title>
+    <link>https://ioerr.github.io/tags/%E8%A7%86%E9%A2%91/</link>
+    <description>Recent content in 视频 on 读写错误</description>
+    <generator>Hugo -- 0.126.0</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ioerr.github.io/tags/%E8%A7%86%E9%A2%91/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI时代的帕金森定律</title>
+      <link>https://ioerr.github.io/posts/ai-shidai-de-pajinsen-dinglv/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ioerr.github.io/posts/ai-shidai-de-pajinsen-dinglv/</guid>
+      <description>一句话能讲清楚的内容，非要自作聪明动用AI消耗资源整出一个10分钟的冗长视频，浪费观众的时间，折磨观众的意志，分散观众的注意力，最后可能还说</description>
+      <content:encoded><![CDATA[<p>一句话能讲清楚的内容，非要自作聪明动用AI消耗资源整出一个10分钟的冗长视频，浪费观众的时间，折磨观众的意志，分散观众的注意力，最后可能还说不明白，这应该可以算是<a href="https://www.geedea.pro/article/human-eats-itself/#fn:3">AI时代</a>的<a href="https://lawsofsoftwareengineering.com/laws/parkinsons-law/">帕金森定律</a>。</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>
