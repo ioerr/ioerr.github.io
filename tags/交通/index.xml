@@ -6,8 +6,47 @@
     <description>Recent content in 交通 on 读写错误</description>
     <generator>Hugo -- 0.126.0</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 03 Jan 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ioerr.github.io/tags/%E4%BA%A4%E9%80%9A/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>路口左转的优化方案</title>
+      <link>https://ioerr.github.io/posts/lukou-zuozhuan-de-youhua-fangan/</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ioerr.github.io/posts/lukou-zuozhuan-de-youhua-fangan/</guid>
+      <description>以前有想过，十字路口双向的车流不能同时放行直行和左转，要分别留出两段时间： 要么两个方向同时放左转时不放直行，同时放直行不放左转； 要么同一时段</description>
+      <content:encoded><![CDATA[<p>以前有想过，十字路口双向的车流不能同时放行直行和左转，要分别留出两段时间：<br>
+要么两个方向同时放左转时不放直行，同时放直行不放左转；<br>
+要么同一时段只有一个方向的直行和左转一起放行。<br>
+有没有更好的优化方案，让冲突的时间尽量减少，每个方向绿灯的时间更长。</p>
+<p>传统的解决方案是环岛（roundabout/traffic circle），也就是俗称的大圆盘。<br>
+好处是没有红绿灯，任意方向都可以汇入中间环形的路口，在合适的路口驶出。<br>
+但在车流量大的时候，环形路口的效率会急剧下降——因为要经过多个路口才驶出的汽车，如果在最外侧车道，每个路口就要和右转驶出的汽车打架，而如果走里侧车道，则在驶入和驶出时要经历两次变道。</p>
+<p>后来发现，还有好几种不同的方案。</p>
+<ul>
+<li>密歇根式左转（Michigan Left）</li>
+</ul>
+<p><img loading="lazy" src="https://iili.io/ou0jGdg.png" alt="Michigan Left"  />
+</p>
+<p>左转车辆先向右转，然后变道进入掉头专用路口掉头；或者先直行，掉头再左转。<br>
+也就是用无需红绿灯控制的掉头，替代了会与对向直行冲突的左转。</p>
+<ul>
+<li>新泽西式匝道（New Jersey Jughandle）</li>
+</ul>
+<p><img loading="lazy" src="https://iili.io/ou0jVkJ.webp" alt="New Jersey Jughandle"  />
+<br>
+左转车辆不走左侧车道，而是从右侧车道进入匝道，再向左完成左转或掉头——对应图中的类型A。<br>
+或者先直行通过十字路口，再进入右转匝道，变为向左的方向，等下一个直行绿灯——对应图中的类型C。但可能要连等两个直行红绿灯。</p>
+<ul>
+<li>斯温顿魔法环岛（Swindon Magic Roundabout）</li>
+</ul>
+<p>把一个大环岛拆成多个外围小环岛加一个中央环岛。<br>
+右转的车（英国的方向相反）先左转，顺时针经过外围小环岛，进入中央环岛后改为逆时针向右转，走到目的路口再驶出。<br>
+如果不熟悉各个路口，也可以逐个通过外围小环岛再驶出，比走中央环岛慢一点。<br>
+看着很复杂，但据说实际效果还不错，通过容量更高，事故率更低——其中一个原因是不得不大大降低车速。</p>
+<p>我倾向于密歇根式左转。<br>
+路径看着比较直观，在现有的道路上改造的成本也较低。只是在掉头处一定要有提前规划和明确指示，避免掉头车辆堵塞直行道路。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>自行车的回归</title>
       <link>https://ioerr.github.io/posts/zixingche-de-huigui/</link>
