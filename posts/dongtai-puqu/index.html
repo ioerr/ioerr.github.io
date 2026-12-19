@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>动态谱曲 @ 读写错误</title>
+<meta name="keywords" content="Strudel, 音乐, 创作, 人工智能, 谱曲">
+<meta name="description" content="如果你不会弹琴，但又想自己摸索着谱曲，可以试试Strudel REPL，它是Tidal Cycles&#43;SuperDirt插件的JavaScrip">
+<meta name="author" content="calon">
+<link rel="canonical" href="https://ioerr.github.io/posts/dongtai-puqu/">
+
+
+<link rel="stylesheet" href="/zhuque-fangsong.css">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lxgw-wenkai-screen-webfont/1.7.0/style.css" referrerpolicy="no-referrer" />
+<link crossorigin="anonymous" href="/assets/css/stylesheet.css" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://ioerr.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://ioerr.github.io/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://ioerr.github.io/favicon.png">
+<link rel="apple-touch-icon" href="https://ioerr.github.io/apple-touch-icon.png">
+<link rel="mask-icon" href="https://ioerr.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="https://ioerr.github.io/posts/dongtai-puqu/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript><link rel="me" href="https://amber.pub/u/calon" />
+
+  
+  <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "ksxrty3n61");
+  </script>
+
+  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XJSTCE8ZC2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-XJSTCE8ZC2');
+  </script>
+  
+
+<meta property="og:title" content="动态谱曲" />
+<meta property="og:description" content="如果你不会弹琴，但又想自己摸索着谱曲，可以试试Strudel REPL，它是Tidal Cycles&#43;SuperDirt插件的JavaScrip" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ioerr.github.io/posts/dongtai-puqu/" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-18T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-18T00:00:00+00:00" />
+
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="动态谱曲"/>
+<meta name="twitter:description" content="如果你不会弹琴，但又想自己摸索着谱曲，可以试试Strudel REPL，它是Tidal Cycles&#43;SuperDirt插件的JavaScrip"/>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "https://ioerr.github.io/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "动态谱曲",
+      "item": "https://ioerr.github.io/posts/dongtai-puqu/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "动态谱曲",
+  "name": "动态谱曲",
+  "description": "如果你不会弹琴，但又想自己摸索着谱曲，可以试试Strudel REPL，它是Tidal Cycles+SuperDirt插件的JavaScrip",
+  "keywords": [
+    "Strudel", "音乐", "创作", "人工智能", "谱曲"
+  ],
+  "articleBody": "如果你不会弹琴，但又想自己摸索着谱曲，可以试试Strudel REPL，它是Tidal Cycles+SuperDirt插件的JavaScript实现版本，能够在浏览器中实时编辑和播放音乐，以在线编码的方式动态谱曲，方便教学，还能顺便托管你创作的曲子。\n比如可以听听这首超级马里奥兄弟的主题曲的效果。\n官方自带了简单的教程。上手门槛不高，但要想达到理想的效果，最好懂一些乐理知识以及了解各种音效的效果。\n这个仓库收录了与Strudel相关的资源。\nYoutube上的Switch Angel持续基于Strudel创作音乐并录制了实时谱曲的视频。\nRustel是用Rust实现的跨平台、本地、实时谱曲工具，在命令行和终端工具中运行，除了Strudel，还支持Tidal、Mondo和SuperCollider这些音乐描述语言，多种插件，可导出为WAV或MP3格式。\n还找到了Strudel音乐工作室这样的免费线上工具，声称可以接入AI辅助音乐创作。\n之前还在Wiwi（好和弦 NiceChord.com的作者）的blog看到离线音乐生成模型YuE和ACE-Music-V1-Flash的介绍。\n如果你有一个创作音乐的梦想，但有各种限制，那么现在可是遇上了好时候了呢。\n",
+  "wordCount" : "520",
+  "inLanguage": "en",
+  "datePublished": "2026-12-18T00:00:00Z",
+  "dateModified": "2026-12-18T00:00:00Z",
+  "author":{
+    "@type": "Person",
+    "name": "calon"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ioerr.github.io/posts/dongtai-puqu/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "读写错误",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ioerr.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+
+<body class="" id="top">
+
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://ioerr.github.io/" accesskey="h" title="读写错误 (Alt + H)">读写错误</a>
+            <div class="logo-switches">
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://ioerr.github.io/archives/" title="archives">
+                    <span>archives</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://ioerr.github.io/categories/" title="categories">
+                    <span>categories</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://ioerr.github.io/index.xml" title="rss">
+                    <span>rss</span>
+                </a>
+            </li>
+            <li>
+                <a href="mailto:ioerr@duck.com" title="mail">
+                    <span>mail</span>
+                </a>
+            </li>
+            
+            
+            
+            <li>
+              <a href="javascript:;" id="toggleLink" class="ignore" onclick="toggleLang()">translate</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      动态谱曲
+    </h1>
+    <div class="post-meta"><span title='2026-12-18 00:00:00 +0000 UTC'>2026-12-18</span>
+
+</div>
+  </header> 
+
+  <div class="post-content"><p>如果你不会弹琴，但又想自己摸索着谱曲，可以试试<a href="https://strudel.cc/">Strudel REPL</a>，它是<a href="https://tidalcycles.org/">Tidal Cycles</a>+<a href="https://codeberg.org/musikinformatik/SuperDirt">SuperDirt</a>插件的JavaScript实现版本，能够在浏览器中实时编辑和播放音乐，以在线编码的方式动态谱曲，方便教学，还能顺便托管你创作的曲子。</p>
+<p>比如可以听听这首<a href="https://strudel.cc/#LyoKICAgIEB0aXRsZSBNYXJpbyB0aGVtZSAKICAgIEBieSBGbG93aGFja2VyCiAgICBPcmlnaW5hbCBzb25nIGNvbXBvc2VkIGJ5IEtvamkgS29uZG8KKi8KCnNldGNwbSgyMDAvNCkKCmNvbnN0IG11dGVTcXVhcmUxID0gZmFsc2U7CmNvbnN0IG11dGVTcXVhcmUyID0gZmFsc2U7CmNvbnN0IG11dGVUcmlhbmdsZSA9IGZhbHNlOwpjb25zdCBtdXRlTm9pc2UgPSBmYWxzZTsKCmxldCB3aGl0ZW5vaXNlID0gCiAgc3RhY2soCiAgICBzb3VuZCgicGluayIpLmRlY2F5KC4wMykudmVsb2NpdHkoMy4yKSwKICAgIHNvdW5kKCJ3aGl0ZSIpLnN0cnVjdCgiLSB4IikuZmFzdCgyKS5kZWNheSguMDIpLAogICAgc291bmQoIndoaXRlIikuc3RydWN0KCItIC0gLSB4IikubHBmKDIwMDApLmZhc3QoMikuZGVjYXkoLjAxKSwKICAgIHNvdW5kKCJ3aGl0ZSIpLnN0cnVjdCgiLSAtIHggLSIpLmhwZig0MDApLmRlY2F5KC4xMikKICAgICkKCmxldCB3aGl0ZW5vaXNlX2JyaWRnZSA9IAogIHN0YWNrKAogICAgc291bmQoIndoaXRlIikuc3RydWN0KCItIDwtIHg%2BIDw8eCAtPiA8LSB4Pj4gPC0gPC0geD4%2BIikuZmFzdCgyKS5kZWNheSguMDQpLAogICAgc291bmQoIndoaXRlIikuc3RydWN0KCJ4IFstIHhdIC0gPHggLT4iKS5ocGYoNDAwKS5kZWNheSguMTQpCiAgICApCgppZiAobXV0ZU5vaXNlKSB7CiAgd2hpdGVub2lzZSA9IHdoaXRlbm9pc2UucG9zdGdhaW4oMCkKICB3aGl0ZW5vaXNlX2JyaWRnZSA9IHdoaXRlbm9pc2VfYnJpZGdlLnBvc3RnYWluKDApCn0KCi8vID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PQovLyBJbnRybwovLyA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0KY29uc3Qgc3F1YXJlMV9pbnRybyA9IGA8CltbRSBFXSBbLSBFXSBbLSBDXSBbRSAtXV0KICBbW0cgLV0gWy0gLV0gW0cyIC1dIFstIC1dXSAKPmAuYWRkKCIyNCIpCgpjb25zdCBzcXVhcmUyX2ludHJvID0gYDwKICBbW0diMiBHYjJdIFstIEdiMl0gWy0gR2IyXSBbR2IyIC1dXQogIFtbQjIgLV0gWy0gLV0gWy0gLV0gWy0gLV1dIAo%2BYC5hZGQoIjI0IikKCmNvbnN0IHRyaWFuZ2xlX2ludHJvID0gYDwKICBbW0QgRF0gWy0gRF0gWy0gRF0gW0QgLV1dCiAgW1tHNCAtXSBbLSAtXSBbRyAtXSBbLSAtXV0gCj5gCgovLyA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0KLy8gUEFSVCBBCi8vID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PQpjb25zdCBzcXVhcmUxX0EgPSBgPAogIFtbQzQgLV0gWy0gR10gLSBbRSAtXV0KICBbWy0gQV0gWy0gQl0gWy0gQmJdIFtBIC1dXSAKICBbW0cgRTQgRzRdIFtbQTRAMyAtXSBbRjQgRzRdXV0KICBbWy0gRTRdIFstIEM0XSBbRDQgQl0gLV0KPmAuYWRkKCIxMiIpCgoKY29uc3Qgc3F1YXJlMl9BID0gYDwKICBbW0UgLV0gWy0gQ10gLSBbRzIgLV1dCiAgW1stIENdIFstIERdIFstIERiXSBbQyAtXV0KICBbW0MgRyBCXSBbW0M0QDMgLV0gW0EgQl1dXQogIFtbLSBBXSBbLSBFXSBbRiBEXSAtXQo%2BYC5hZGQoIjEyIikKCmNvbnN0IHRyaWFuZ2xlX0EgPSBgPAogIFtbRyAtXSBbLSBFXSAtIFtDIC1dXQogIFtbLSBGXSBbLSBHXSBbLSBHYl0gW0YgLV1dIAogIFtbRSBDNCBFNF0gW1tGNEAzIC1dIFtENCBFNF1dXQogIFtbLSBDNF0gWy0gQV0gW0IgR10gLV0KPmAKCi8vID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PQovLyBQQVJUIEItMQovLyA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0KY29uc3Qgc3F1YXJlMV9CID0gYDwKICBbLSBbRyBGI10gW0YgRCNdIFstIEVdXQogIFtbLSBBYjJdIFtBMiBDXSBbLSBBMl0gW0MgRF1dIAogIFstIFtHIEYjXSBbRiBEI10gWy0gRV1dCiAgW1stIEM0XSBbLSBDNF0gW0M0IC1dIC1dCj5gLmFkZCgiMjQiKQoKY29uc3Qgc3F1YXJlMl9CID0gYDwKICBbLSBbRSBFYl0gW0QgQjJdIFstIENdXQogIFtbLSBFMl0gW0YyIEcyXSBbLSBDMl0gW0UyIEYyXV0gCiAgWy0gW0UgRWJdIFtEIEIyXSBbLSBDXV0KICBbWy0gRl0gWy0gRl0gW0YgLV0gLV0KPmAuYWRkKCIyNCIpCgpjb25zdCB0cmlhbmdsZV9CID0gYDwKICBbW0MgLV0gWy0gR10gWy0gLV0gW0M0IC1dXQogIFtbRiAtXSBbLSBDNF0gW0M0IC1dIFtGIC1dXSAKICBbW0MgLV0gWy0gR10gWy0gQl0gW0M0IC1dXQogIFtbLSBHNV0gWy0gRzVdIFtHNSAtXSBbRyAtXV0KPmAKCi8vID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PQovLyBQQVJUIEItMgovLyA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0KY29uc3Qgc3F1YXJlMV9CMiA9IGA8CiAgWy0gW0cgRiNdIFtGIEQjXSBbLSBFXV0KICBbWy0gQWIyXSBbQTIgQ10gWy0gQTJdIFtDIERdXSAKICBbWy0gLV0gW0QjIC1dIFstIERdIC1dCiAgW0MgLSAtIC1dCj5gLmFkZCgiMjQiKQoKY29uc3Qgc3F1YXJlMl9CMiA9IGA8CiAgWy0gW0UgRWJdIFtEIEIyXSBbLSBDXV0KICBbWy0gRTJdIFtGMiBHMl0gWy0gQzJdIFtFMiBGMl1dIAogIFtbLSAtXSBbRyMyIC1dIFstIEYyXSAtXQogIFtFMiAtIC0gLSBdCj5gLmFkZCgiMjQiKQoKY29uc3QgdHJpYW5nbGVfQjIgPSBgPAogIFtbQyAtXSBbLSBHXSBbLSAtXSBbQzQgLV1dCiAgW1tGIC1dIFstIEM0XSBbQzQgLV0gW0YgLV1dIAogIFtbQyAtXSBbQWIgLV0gWy0gQmJdIC1dCiAgW1tDNCAtXSBbLSBHXSBbRyAtXSBbQyAtXV0KPmAKCi8vID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PQovLyBQQVJUIEMgKGJyaWRnZSkKLy8gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09CmNvbnN0IHNxdWFyZTFfQyA9IGA8CiAgW1tDIENdIFstIENdIFstIENdIFtEIC1dXQogIFtbRSBDXSBbLSBBMl0gW0cyIC1dIFstIC1dXSAKICBbW0MgQ10gWy0gQ10gWy0gQ10gW0QgRV1dCiAgWy1dCj5gLmFkZCgiMjQiKQoKY29uc3Qgc3F1YXJlMl9DID0gYDwKICBbW0FiMiBBYjJdIFstIEFiMl0gWy0gQWIyXSBbQmIyIC1dXQogIFtbRzIgRTJdIFstIEUyXSBbQzIgLV0gWy0gLV1dIAogIFtbQWIyIEFiMl0gWy0gQWIyXSBbLSBBYjJdIFtCYjIgRzJdXQogIFstXQo%2BYC5hZGQoIjI0IikKCmNvbnN0IHRyaWFuZ2xlX0MgPSBgPAogIFtbQWIyIC1dIFstIEViXSBbLSAtXSBbQWIgLV1dCiAgW1tHIC1dIFstIENdIFstIC1dIFtHMiAtXV0gCiAgW1tBYjIgLV0gWy0gRWJdIFstIC1dIFtBYiAtXV0KICBbW0cgLV0gWy0gQ10gWy0gLV0gW0cyIC1dXSAKPmAKCgovLyA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0KLy8gUEFSVCBDLTIgKGJyaWRnZSkKLy8gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09CmNvbnN0IHNxdWFyZTFfQzIgPSBgPAogIFtbQyBDXSBbLSBDXSBbLSBDXSBbRCAtXV0KICBbW0UgQ10gWy0gQTJdIFtHMiAtXSBbLSAtXV0gCiAgW1tFIEVdIFstIEVdIFstIENdIFtFIC1dXQogIFtbRyAtXSBbLSAtXSBbRzIgLV0gWy0gLV1dIAo%2BYC5hZGQoIjI0IikKCmNvbnN0IHNxdWFyZTJfQzIgPSBgPAogIFtbQWIyIEFiMl0gWy0gQWIyXSBbLSBBYjJdIFtCYjIgLV1dCiAgW1tHMiBFMl0gWy0gRTJdIFtDMiAtXSBbLSAtXV0gCiAgW1tHYjIgR2IyXSBbLSBHYjJdIFstIEdiMl0gW0diMiAtXV0KICBbW0IyIC1dIFstIC1dIFstIC1dIFstIC1dXSAKPmAuYWRkKCIyNCIpCgpjb25zdCB0cmlhbmdsZV9DMiA9IGA8CiAgW1tBYjIgLV0gWy0gRWJdIFstIC1dIFtBYiAtXV0KICBbW0cgLV0gWy0gQ10gWy0gLV0gW0cyIC1dXSAKICBbW0QgRF0gWy0gRF0gWy0gRF0gW0QgLV1dCiAgW1tHNCAtXSBbLSAtXSBbRyAtXSBbLSAtXV0gCj5gCgovLyA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0KLy8gUEFSVCBEID0%2BIFNhbWUgYXMgUGFydCBBCi8vID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PQoKLy8gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09Ci8vIFBBUlQgRQovLyA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0KCmNvbnN0IHNxdWFyZTFfRSA9IGA8CiAgW1tFIENdIFstIEcyXSBbLSAtXSBbRyMyIC1dXQogIFtbQTIgRl0gWy0gRl0gW0EyIC1dIFstIC1dXSAKICBbW0IyIEFdIFstIEFAMiAtXSBbQUA0IEdAMl0gWy0gRl1dCiAgW1tFIENdIFstIEEyXSBbRzIgLV0gWy0gLV1dIAo%2BYC5hZGQoIjI0IikKCmNvbnN0IHNxdWFyZTJfRSA9IGA8CiAgW1tDIEcyXSBbLSBFMl0gWy0gLV0gW0UyIC1dXQogIFtbRjIgQ10gWy0gQ10gW0YyIC1dIFstIC1dXSAKICBbW0cyIEZdIFstIEZAMiAtXSBbRkA0IEVAMl0gWy0gRF1dCiAgW1tDIEEyXSBbLSBGMl0gW0UyIC1dIFstIC1dXSAKPmAuYWRkKCIyNCIpCgpjb25zdCB0cmlhbmdsZV9FID0gYDwKICBbW0MgLV0gWy0gRiNdIFtHIC1dIFtDNCAtXV0KICBbW0YgLV0gW0YgLV0gW0M0IEM0XSBbRiAtXV0gCiAgW1tEIC1dIFstIEZdIFtHIC1dIFtCIC1dXQogIFtbRyAtXSBbRyAtXSBbQzQgQzRdIFtHIC1dXSAKPmAKCi8vID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PQovLyBQQVJUIEUyCi8vID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PQoKY29uc3Qgc3F1YXJlMV9FMiA9IGA8CiAgW1tFIENdIFstIEcyXSBbLSAtXSBbRyMyIC1dXQogIFtbQTIgRl0gWy0gRl0gW0EyIC1dIFstIC1dXSAKICBbW0IyIEZdIFstIEZdIFtGQDQgRUAyXSBbLSBEXV0KICBbW0MgLV0gWy0gLV0gWy0gLV0gWy0gLV1dIAo%2BYC5hZGQoIjI0IikKCmNvbnN0IHNxdWFyZTJfRTIgPSBgPAogIFtbQyBHMl0gWy0gRTJdIFstIC1dIFtFMiAtXV0KICBbW0YyIENdIFstIENdIFtGMiAtXSBbLSAtXV0gCiAgW1tHMiBEXSBbLSBEXSBbREA0IENAMl0gWy0gQjJdXQogIFtbRzIgRTJdIFstIEUyXSBbQzIgLV0gWy0gLV1dIAo%2BYC5hZGQoIjI0IikKCmNvbnN0IHRyaWFuZ2xlX0UyID0gYDwKICBbW0MgLV0gWy0gRiNdIFtHIC1dIFtDNCAtXV0KICBbW0YgLV0gW0YgLV0gW0M0IEM0XSBbRiAtXV0gCiAgW1tHIC1dIFstIEddIFtHIC0gQV0gWy0gQkAyXV0KICBbW0M0IC1dIFtHIC1dIFtDIC1dIFstIC1dXSAKPmAKCi8vID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PQovLyBTVFJVQ1RVUkUKLy8gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09ID09PSA9PT0gPT09CiQ6IGFycmFuZ2UoCiAgLy8gPT09IEludHJvID09PQogICBbMiwgc3RhY2soCiAgICAgIHNxcjFTb3VuZChzcXVhcmUxX2ludHJvKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfaW50cm8pLAogICAgICB0cmlhbmdsZVNvdW5kKHRyaWFuZ2xlX2ludHJvKSwKICAgICAgd2hpdGVub2lzZV9icmlkZ2UpLl9zY29wZSgpXSwKICAvLyA9PT0gUGFydCBBID09PQogICBbOCwgc3RhY2soCiAgICAgIHNxcjFTb3VuZChzcXVhcmUxX0EpLAogICAgICBzcXIyU291bmQoc3F1YXJlMl9BKSwKICAgICAgdHJpYW5nbGVTb3VuZCh0cmlhbmdsZV9BKSwKICAgICAgd2hpdGVub2lzZSkuX3Njb3BlKCldLAogIC8vID09PSBQYXJ0IEItMSA9PT0KICAgWzQsIHN0YWNrKAogICAgICBzcXIxU291bmQoc3F1YXJlMV9CKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfQiksCiAgICAgIHRyaWFuZ2xlU291bmQodHJpYW5nbGVfQiksCiAgICAgIHdoaXRlbm9pc2UpLl9zY29wZSgpXSwKICAvLyA9PT0gUGFydCBCLTIgPT09CiAgIFs0LCBzdGFjaygKICAgICAgc3FyMVNvdW5kKHNxdWFyZTFfQjIpLAogICAgICBzcXIyU291bmQoc3F1YXJlMl9CMiksCiAgICAgIHRyaWFuZ2xlU291bmQodHJpYW5nbGVfQjIpLAogICAgICB3aGl0ZW5vaXNlCiAgICkuX3Njb3BlKCldLAogIC8vID09PSBQYXJ0IEItMyAoc2FtZSBhcyBCKSA9PT0KICAgWzQsIHN0YWNrKAogICAgICBzcXIxU291bmQoc3F1YXJlMV9CKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfQiksCiAgICAgIHRyaWFuZ2xlU291bmQodHJpYW5nbGVfQiksCiAgICAgIHdoaXRlbm9pc2UpLl9zY29wZSgpXSwKICAvLyA9PT0gUGFydCBCLTQgKHNhbWUgYXMgQi0yKSA9PT0KICAgWzQsIHN0YWNrKAogICAgICBzcXIxU291bmQoc3F1YXJlMV9CMiksCiAgICAgIHNxcjJTb3VuZChzcXVhcmUyX0IyKSwKICAgICAgdHJpYW5nbGVTb3VuZCh0cmlhbmdsZV9CMiksCiAgICAgIHdoaXRlbm9pc2UKICAgKS5fc2NvcGUoKV0sCiAgLy8gPT09IFBhcnQgQyAoYnJpZGdlKSA9PT0KICAgWzQsIHN0YWNrKAogICAgICBzcXIyU291bmQoc3F1YXJlMV9DKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfQyksCiAgICAgIHRyaWFuZ2xlU291bmQodHJpYW5nbGVfQyksCiAgICAgIHdoaXRlbm9pc2VfYnJpZGdlKS5fc2NvcGUoKV0sCiAgLy8gPT09IFBhcnQgQy0yIChicmlkZ2UpID09PQogICBbNCwgc3RhY2soCiAgICAgIHNxcjFTb3VuZChzcXVhcmUxX0MyKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfQzIpLAogICAgICB0cmlhbmdsZVNvdW5kKHRyaWFuZ2xlX0MyKSwKICAgICAgd2hpdGVub2lzZV9icmlkZ2UpLl9zY29wZSgpXSwKICAvLyA9PT0gUGFydCBEIChzYW1lIGFzIEEpID09PQogICBbOCwgc3RhY2soCiAgICAgIHNxcjFTb3VuZChzcXVhcmUxX0EpLAogICAgICBzcXIyU291bmQoc3F1YXJlMl9BKSwKICAgICAgdHJpYW5nbGVTb3VuZCh0cmlhbmdsZV9BKSwKICAgICAgd2hpdGVub2lzZSkuX3Njb3BlKCldLAogIC8vID09PSBQYXJ0IEUgPT09CiAgIFs0LCBzdGFjaygKICAgICAgc3FyMVNvdW5kKHNxdWFyZTFfRSksCiAgICAgIHNxcjJTb3VuZChzcXVhcmUyX0UpLAogICAgICB0cmlhbmdsZVNvdW5kKHRyaWFuZ2xlX0UpLAogICAgICB3aGl0ZW5vaXNlKS5fc2NvcGUoKV0sCiAgLy8gPT09IFBhcnQgRS0yID09PQogICBbNCwgc3RhY2soCiAgICAgIHNxcjFTb3VuZChzcXVhcmUxX0UyKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfRTIpLAogICAgICB0cmlhbmdsZVNvdW5kKHRyaWFuZ2xlX0UyKSwKICAgICAgd2hpdGVub2lzZSkuX3Njb3BlKCldLAogIC8vID09PSBQYXJ0IEUtMyAoc2FtZSBhcyBFKSA9PT0KICAgWzQsIHN0YWNrKAogICAgICBzcXIxU291bmQoc3F1YXJlMV9FKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfRSksCiAgICAgIHRyaWFuZ2xlU291bmQodHJpYW5nbGVfRSksCiAgICAgIHdoaXRlbm9pc2UpLl9zY29wZSgpXSwKICAvLyA9PT0gUGFydCBFLTQgKHNhbWUgYXMgRS0yKSA9PT0KICAgWzQsIHN0YWNrKAogICAgICBzcXIxU291bmQoc3F1YXJlMV9FMiksCiAgICAgIHNxcjJTb3VuZChzcXVhcmUyX0UyKSwKICAgICAgdHJpYW5nbGVTb3VuZCh0cmlhbmdsZV9FMiksCiAgICAgIHdoaXRlbm9pc2UpLl9zY29wZSgpXSwKICAvLyA9PT0gUGFydCBGIChicmlnZSwgc2FtZSBhcyBDKSA9PT0KICAgWzQsIHN0YWNrKAogICAgICBzcXIxU291bmQoc3F1YXJlMV9DKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfQyksCiAgICAgIHRyaWFuZ2xlU291bmQodHJpYW5nbGVfQyksCiAgICAgIHdoaXRlbm9pc2VfYnJpZGdlKS5fc2NvcGUoKV0sCiAgLy8gPT09IFBhcnQgRi0yIChicmlnZSwgc2FtZSBhcyBDLTIpID09PQogICBbNCwgc3RhY2soCiAgICAgIHNxcjFTb3VuZChzcXVhcmUxX0MyKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfQzIpLAogICAgICB0cmlhbmdsZVNvdW5kKHRyaWFuZ2xlX0MyKSwKICAgICAgd2hpdGVub2lzZV9icmlkZ2UpLl9zY29wZSgpXSwKICAvLyA9PT0gUGFydCBHIChzYW1lIGFzIEUpID09PQogICBbNCwgc3RhY2soCiAgICAgIHNxcjFTb3VuZChzcXVhcmUxX0UpLAogICAgICBzcXIyU291bmQoc3F1YXJlMl9FKSwKICAgICAgdHJpYW5nbGVTb3VuZCh0cmlhbmdsZV9FKSwKICAgICAgd2hpdGVub2lzZSkuX3Njb3BlKCldLAogIC8vID09PSBQYXJ0IEctMiAoc2FtZSBhcyBFLTIpID09PQogICBbNCwgc3RhY2soCiAgICAgIHNxcjFTb3VuZChzcXVhcmUxX0UyKSwKICAgICAgc3FyMlNvdW5kKHNxdWFyZTJfRTIpLAogICAgICB0cmlhbmdsZVNvdW5kKHRyaWFuZ2xlX0UyKSwKICAgICAgd2hpdGVub2lzZSkuX3Njb3BlKCldLAopCgpmdW5jdGlvbiBzcXIxU291bmQoeCl7CiAgaWYgKG11dGVTcXVhcmUxKSByZXR1cm4gbm90ZSh4KS5nYWluKDApOwogIHJldHVybiBub3RlKHgpLnMoInNxdWFyZSIpLmNsaXAoIjAuNyIpLnJlbGVhc2UoMCkuY3J1c2goNCkuZ2FpbigwLjMpOwp9CgpmdW5jdGlvbiBzcXIyU291bmQoeCl7CiAgaWYgKG11dGVTcXVhcmUyKSByZXR1cm4gbm90ZSh4KS5nYWluKDApOwogIHJldHVybiBub3RlKHgpLnMoInNxdWFyZSIpLmNsaXAoIjAuNyIpLnJlbGVhc2UoMCkuY3J1c2goNCkuZ2FpbigwLjMpOwp9CgpmdW5jdGlvbiB0cmlhbmdsZVNvdW5kKHgpewogIGlmIChtdXRlVHJpYW5nbGUpIHJldHVybiBub3RlKHgpLmdhaW4oMCk7CiAgcmV0dXJuIG5vdGUoeCkucygidHJpYW5nbGUiKS5jbGlwKCIwLjciKS5kZWNheSgwLjkpLmNydXNoKDgpLmdhaW4oMC44KTsKfQo%3D">超级马里奥兄弟的主题曲</a>的效果。</p>
+<p>官方自带了简单的<a href="https://strudel.cc/workshop/getting-started/">教程</a>。上手门槛不高，但要想达到理想的效果，最好懂一些乐理知识以及了解各种音效的效果。</p>
+<p>这个<a href="https://github.com/terryds/awesome-strudel">仓库</a>收录了与Strudel相关的资源。<br>
+Youtube上的<a href="https://www.youtube.com/@Switch-Angel">Switch Angel</a>持续基于Strudel创作音乐并录制了实时谱曲的视频。<br>
+<a href="https://github.com/tzfm/rustel">Rustel</a>是用Rust实现的跨平台、本地、实时谱曲工具，在命令行和终端工具中运行，除了Strudel，还支持Tidal、Mondo和SuperCollider这些音乐描述语言，多种插件，可导出为WAV或MP3格式。<br>
+还找到了<a href="https://tools.cmdragon.cn/zh/apps/strudel-music-studio">Strudel音乐工作室</a>这样的免费线上工具，声称可以接入AI辅助音乐创作。</p>
+<p>之前还在<a href="https://wiwi.blog/">Wiwi</a>（<a href="https://nicechord.com/">好和弦 NiceChord.com</a>的作者）的blog看到离线音乐生成模型<a href="https://github.com/multimodal-art-projection/YuE">YuE</a>和<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash">ACE-Music-V1-Flash</a>的介绍。</p>
+<p>如果你有一个创作音乐的梦想，但有各种限制，那么现在可是遇上了好时候了呢。</p>
+
+
+  </div>
+
+  <div class="post-content">
+    
+  </div>
+  <footer class="post-footer">
+    <ul class="post-tags">
+      <li><a href="https://ioerr.github.io/tags/strudel/">Strudel</a></li>
+      <li><a href="https://ioerr.github.io/tags/%E9%9F%B3%E4%B9%90/">音乐</a></li>
+      <li><a href="https://ioerr.github.io/tags/%E5%88%9B%E4%BD%9C/">创作</a></li>
+      <li><a href="https://ioerr.github.io/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/">人工智能</a></li>
+      <li><a href="https://ioerr.github.io/tags/%E8%B0%B1%E6%9B%B2/">谱曲</a></li>
+      
+        
+          <a href="/categories/%E5%BC%A6%E5%8A%A8%E6%88%91%E5%BF%83">弦动我心</a>
+        
+          <a href="/categories/%E8%BD%AF%E7%A1%AC%E6%8C%A8%E8%B8%A2">软硬挨踢</a>
+        
+      
+    </ul>
+  </footer>
+
+  <hr>
+  欢迎邮件联系 <a href="mailto:ioerr@duck.com">ioerr@duck.com</a><div class="post-footer">
+  <script src="https://giscus.app/client.js"
+      data-repo="ioerr/ioerr.github.io"
+      data-repo-id="MDEwOlJlcG9zaXRvcnk3ODcyMDY0Mg=="
+      data-category="General"
+      data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyOTM2MDQy"
+      data-mapping="pathname"
+      data-strict="1"
+      data-reactions-enabled="0"
+      data-emit-metadata="0"
+      data-input-position="bottom"
+      data-theme="light_protanopia"
+      data-lang="en"
+      data-loading="lazy"
+      crossorigin="anonymous"
+      async>
+  </script>
+</div>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="https://ioerr.github.io/">读写错误</a></span> · 
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      
+      
+      translate.listener.start(); 
+      
+      
+    </script>
+    <script>
+    function toggleLang() {
+      var el = document.getElementById('toggleLink');
+      if (el.dataset.lang === 'en') {
+        translate.reset();
+        el.textContent = 'english';
+        el.dataset.lang = 'zh';
+      } else {
+        translate.changeLanguage('english');
+        el.textContent = 'reset';
+        el.dataset.lang = 'en';
+      }
+    }
+    </script>
+    
+    <script src="/js/pangu.umd.min.js"></script>
+    <script>
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => pangu.autoSpacePage());
+      } else {
+        
+        pangu.autoSpacePage();
+      }
+    </script>
+
+    
+      <script type="text/javascript">
+      var sc_project=12868824; 
+      var sc_invisible=1; 
+      var sc_security="2b736cd7"; 
+      </script>
+      <script type="text/javascript"
+      src="https://www.statcounter.com/counter/counter.js"
+      async></script>
+      <noscript><div class="statcounter"><a title="Web Analytics"
+      href="https://statcounter.com/" target="_blank"><img
+      class="statcounter"
+      src="https://c.statcounter.com/12868824/0/2b736cd7/1/"
+      alt="Web Analytics"
+      referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+    
+    
+    <script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+    <script>LA.init({id:"K1apcB9eUWAIknK4",ck:"K1apcB9eUWAIknK4"})</script>
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+</body>
+
+</html>
