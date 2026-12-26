@@ -6,8 +6,22 @@
     <description>Recent content in Categories on 读写错误</description>
     <generator>Hugo -- 0.126.0</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ioerr.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>灯泡短路</title>
+      <link>https://ioerr.github.io/categories/%E7%81%AF%E6%B3%A1%E7%9F%AD%E8%B7%AF/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://ioerr.github.io/categories/%E7%81%AF%E6%B3%A1%E7%9F%AD%E8%B7%AF/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>软硬挨踢</title>
+      <link>https://ioerr.github.io/categories/%E8%BD%AF%E7%A1%AC%E6%8C%A8%E8%B8%A2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://ioerr.github.io/categories/%E8%BD%AF%E7%A1%AC%E6%8C%A8%E8%B8%A2/</guid>
+      <description></description>
+    </item>
     <item>
       <title>生生不息</title>
       <link>https://ioerr.github.io/categories/%E7%94%9F%E7%94%9F%E4%B8%8D%E6%81%AF/</link>
@@ -51,13 +65,6 @@
       <description></description>
     </item>
     <item>
-      <title>软硬挨踢</title>
-      <link>https://ioerr.github.io/categories/%E8%BD%AF%E7%A1%AC%E6%8C%A8%E8%B8%A2/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ioerr.github.io/categories/%E8%BD%AF%E7%A1%AC%E6%8C%A8%E8%B8%A2/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>人品界面</title>
       <link>https://ioerr.github.io/categories/%E4%BA%BA%E5%93%81%E7%95%8C%E9%9D%A2/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -83,13 +90,6 @@
       <link>https://ioerr.github.io/categories/%E4%BD%93%E8%82%B2%E8%BF%90%E5%8A%A8/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ioerr.github.io/categories/%E4%BD%93%E8%82%B2%E8%BF%90%E5%8A%A8/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>生有可恋</title>
-      <link>https://ioerr.github.io/categories/%E7%94%9F%E6%9C%89%E5%8F%AF%E6%81%8B/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://ioerr.github.io/categories/%E7%94%9F%E6%9C%89%E5%8F%AF%E6%81%8B/</guid>
       <description></description>
     </item>
   </channel>
