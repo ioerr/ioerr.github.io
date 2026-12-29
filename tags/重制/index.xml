@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>重制 on 读写错误</title>
+    <link>https://ioerr.github.io/tags/%E9%87%8D%E5%88%B6/</link>
+    <description>Recent content in 重制 on 读写错误</description>
+    <generator>Hugo -- 0.126.0</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ioerr.github.io/tags/%E9%87%8D%E5%88%B6/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Open Dungeon Raid</title>
+      <link>https://ioerr.github.io/posts/open-dungeon-raid/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ioerr.github.io/posts/open-dungeon-raid/</guid>
+      <description>多年前提到过Dungeon Raid这款手机游戏，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系</description>
+      <content:encoded><![CDATA[<p><a href="../dungeon-raid">多年前提到过Dungeon Raid这款手机游戏</a>，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系统更新后再也无法正常运行，从此便销声匿迹，十分可惜。</p>
+<p>最近在<a href="https://play.taptap.com/">TapTap Play</a>上许愿时，想到了这个游戏，几天后就有<a href="https://play.taptap.com/@ou-968">网友</a>做了一个游戏叫<a href="https://play.taptap.com/p/v3rzzb-wickblade">烛刃地牢</a>。AI制作很快，但我估计这位朋友没有玩过原作，所以还是没有满足愿望。</p>
+<p>然后我又抱着试试看的心态，再找找有没有其他怀念这款游戏的人有尝试重制。结果还真找到了！</p>
+<p><a href="https://github.com/kaiyoti/open-dungeon-raid">Open Dungeon Raid</a>，从零开始重新制作的《地牢突袭/Dungeon Raid》（注意：使用的美术素材、音效和字体并未经原作者Alex Kuptsov许可)，刚发布才2个月。可以在<a href="https://kaiyoti.github.io/open-dungeon-raid/hd/">浏览器</a>和<a href="https://github.com/kaiyoti/open-dungeon-raid/releases/latest">Android平台</a>运行。但iOS平台无法上架也无法自己安装，就不要想了。</p>
+<p><img loading="lazy" src="https://iili.io/Hu6AnhgD.png" alt="Open Dungeon Raid"  />
+</p>
+<p>我试着玩了几局，体验和原版基本差不多，只是有些<a href="https://github.com/kaiyoti/open-dungeon-raid/issues/2">界面元素和文字错乱</a>。</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

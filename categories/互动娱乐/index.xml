@@ -6,8 +6,23 @@
     <description>Recent content in 互动娱乐 on 读写错误</description>
     <generator>Hugo -- 0.126.0</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ioerr.github.io/categories/%E4%BA%92%E5%8A%A8%E5%A8%B1%E4%B9%90/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Open Dungeon Raid</title>
+      <link>https://ioerr.github.io/posts/open-dungeon-raid/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ioerr.github.io/posts/open-dungeon-raid/</guid>
+      <description>多年前提到过Dungeon Raid这款手机游戏，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系</description>
+      <content:encoded><![CDATA[<p><a href="../dungeon-raid">多年前提到过Dungeon Raid这款手机游戏</a>，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系统更新后再也无法正常运行，从此便销声匿迹，十分可惜。</p>
+<p>最近在<a href="https://play.taptap.com/">TapTap Play</a>上许愿时，想到了这个游戏，几天后就有<a href="https://play.taptap.com/@ou-968">网友</a>做了一个游戏叫<a href="https://play.taptap.com/p/v3rzzb-wickblade">烛刃地牢</a>。AI制作很快，但我估计这位朋友没有玩过原作，所以还是没有满足愿望。</p>
+<p>然后我又抱着试试看的心态，再找找有没有其他怀念这款游戏的人有尝试重制。结果还真找到了！</p>
+<p><a href="https://github.com/kaiyoti/open-dungeon-raid">Open Dungeon Raid</a>，从零开始重新制作的《地牢突袭/Dungeon Raid》（注意：使用的美术素材、音效和字体并未经原作者Alex Kuptsov许可)，刚发布才2个月。可以在<a href="https://kaiyoti.github.io/open-dungeon-raid/hd/">浏览器</a>和<a href="https://github.com/kaiyoti/open-dungeon-raid/releases/latest">Android平台</a>运行。但iOS平台无法上架也无法自己安装，就不要想了。</p>
+<p><img loading="lazy" src="https://iili.io/Hu6AnhgD.png" alt="Open Dungeon Raid"  />
+</p>
+<p>我试着玩了几局，体验和原版基本差不多，只是有些<a href="https://github.com/kaiyoti/open-dungeon-raid/issues/2">界面元素和文字错乱</a>。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>游戏成为下一个抖音、红果？</title>
       <link>https://ioerr.github.io/posts/youxi-chengwei-xiayige-douyin-hongguo/</link>
@@ -286,15 +301,9 @@ Chairman 没有明显触犯任何一条（进入游戏都比龟速的 FM 快了�
       <pubDate>Fri, 24 Feb 2012 09:16:25 +0000</pubDate>
       <guid>https://ioerr.github.io/posts/dungeon-raid/</guid>
       <description>之前有提过不满大部分移动设备触屏游戏的设计，不过有基本符合要求的好游戏还是要适时称赞的。 就我目前接触过的游戏来看，Dungeon Raid 是触犯戒条</description>
-      <content:encoded><![CDATA[<p>之前<a href="http://calon.weblogs.us/yidong_shebei_chuping_youxi_liujie/">有提过不满大部分移动设备触屏游戏的设计</a>，不过有基本符合要求的好游戏还是要适时称赞的。</p>
-<p>就我目前接触过的游戏来看，<a href="http://itunes.apple.com/us/app/dungeon-raid/id403090531?mt=8">Dungeon<br>
-Raid</a><br>
-是触犯戒条最少的（以及 Tiny Tower、Triple Town，这里只说最先上市的<br>
-Dungeon Raid）。<br>
+      <content:encoded><![CDATA[<p>之前<a href="../yidong-shebei-chuping-youxi-liujie/">有提过不满大部分移动设备触屏游戏的设计</a>，不过有基本符合要求的好游戏还是要适时称赞的。</p>
+<p>就我目前接触过的游戏来看，<a href="http://itunes.apple.com/us/app/dungeon-raid/id403090531?mt=8">Dungeon Raid</a> 是触犯戒条最少的（以及 Tiny Tower、Triple Town，这里只说最先上市的 Dungeon Raid）。<br>
 这个游戏上市的时间很久了，不过其设计值得学习。</p>
-<p><img loading="lazy" src="http://a5.mzstatic.com/us/r1000/031/Purple/3e/bb/d4/mzl.ggwriucc.320x480-75.jpg" alt="Dungeon&lt;br&gt;
-Raid"  />
-</p>
 <p>1、图文识别<br>
 缺点是仍有太小的图文，比如怪物的描述文字、技能和特性的图标等等。<br>
 而且怪物的描述文字出现在图标下方，正好被手指挡住，是个败笔。<br>
@@ -322,19 +331,16 @@ Raid"  />
       <pubDate>Fri, 14 Oct 2011 11:17:57 +0000</pubDate>
       <guid>https://ioerr.github.io/posts/yidong-shebei-chuping-youxi-liujie/</guid>
       <description>时常觉得 iPod/iPhone 上既好玩又耐玩而且适合边走边玩的游戏实在太少，细细想了一下，可能有以下几点造成难以见到完美的快餐游戏： 1、图文难以识别。 本来眼神就</description>
-      <content:encoded><![CDATA[<p>时常觉得 iPod/iPhone<br>
-上既好玩又耐玩而且适合边走边玩的游戏实在太少，细细想了一下，可能有以下几点造成难以见到完美的快餐游戏：</p>
+      <content:encoded><![CDATA[<p>时常觉得 iPod/iPhone 上既好玩又耐玩而且适合边走边玩的游戏实在太少，细细想了一下，可能有以下几点造成难以见到完美的快餐游戏：</p>
 <p>1、图文难以识别。<br>
 本来眼神就不怎么好，还要移动中阅读和操作，游戏就应该尽量减少文字，增加易于识别的图示，如果非得有文字，也要足够大才行。<br>
 比如 Merchant Quest 中交易物品名称的文字细如蚊，伤眼又伤心。</p>
 <p>图片、色彩混杂无序，也会乱人眼，太多游戏我一看到预览图就完全没有尝试的欲望了，典型就是各种建设经营类游戏。</p>
 <p>2、指点不便，操作不灵。<br>
-按钮小，手指大，经常按错按钮，比如 Football Manager Handheld<br>
-中变更球员名单，很容易点错球员；<br>
+按钮小，手指大，经常按错按钮，比如 Football Manager Handheld 中变更球员名单，很容易点错球员；<br>
 直接的解决之道是扩大按钮，扩大按钮间隔，或者按钮边框不响应点击；<br>
 间接解决的办法是大改界面，比如从桌面游戏移植过来的，就不能照搬密密麻麻的界面按钮。</p>
-<p>滑动不精确，不连贯，也影响操作成功率，比如贪吃蛇类游戏 Hard Lines 的<br>
-swipe 操作模式，以手指滑动控制贪吃蛇前进方向，但稍不注意就会“打摆子”；<br>
+<p>滑动不精确，不连贯，也影响操作成功率，比如贪吃蛇类游戏 Hard Lines 的 swipe 操作模式，以手指滑动控制贪吃蛇前进方向，但稍不注意就会“打摆子”；<br>
 如果游戏对操作精度很高，不建议默认采用滑动操作。</p>
 <p>至于各种足球、ARPG、格斗游戏中超难用的虚拟方向键，我只能说很佩服那些能够忍受的真·玩家。</p>
 <p>3、必须双手或横屏操作，无法充分解放另一只手<br>
@@ -350,8 +356,7 @@ swipe 操作模式，以手指滑动控制贪吃蛇前进方向，但稍不注�
 有的游戏实在太复杂了，用户读档回到游戏中，还要花好几分钟才能搞清楚状况，等到热身结束，搞不好就要因为其他事情而不得不退出游戏了。</p>
 <p>6、没有足够的成就感<br>
 规则简单，内容贫乏，缺少养成经营元素，很难吸引用户长期重复的沉迷其中。<br>
-比如 Minesweeper<br>
-这样的经典游戏，虽然临时玩几局很有意思，可是就算玩一整天，其成就感也不会累积。</p>
+比如 Minesweeper 这样的经典游戏，虽然临时玩几局很有意思，可是就算玩一整天，其成就感也不会累积。</p>
 ]]></content:encoded>
     </item>
     <item>
@@ -363,57 +368,6 @@ swipe 操作模式，以手指滑动控制贪吃蛇前进方向，但稍不注�
       <content:encoded><![CDATA[<p>因为<a href="http://www.wesnoth.cn/">韦诺之战中文论坛</a>中有人提出来，所以抽时间翻译了下 the Battle for Wesnoth 的《高级战术手册》，只润色了一遍，而且因为游戏水平有限，一些存疑的地方给出了原文。</p>
 <p>译自 Wesnoth Wiki 的 <a href="http://wiki.wesnoth.org/AdvancedTactics">AdvancedTactics</a>，<a href="http://wiki.wesnoth.org/Advanced_Tactics_%28Simplified_Chinese%29">这里是简体中文的页面</a>。</p>
 <p>翻译过程中学到了一些之前没有发现的战术，比如用夜行单位堵路、背刺单位成对狩猎落单的单位、在不利时段开始前下毒、即将过关时不要升级。</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>FMHi2011</title>
-      <link>https://ioerr.github.io/posts/fmhi2011/</link>
-      <pubDate>Tue, 25 Jan 2011 04:41:27 +0000</pubDate>
-      <guid>https://ioerr.github.io/posts/fmhi2011/</guid>
-      <description>自从入手 Kindle 3之后，iPod Touch 就移交给老婆了（或者应该说，因为老婆想玩 iPod 游戏，所以为了看书，又不想多花钱，所以才入手了 Kindle 3）。 用了1年的 iPod To</description>
-      <content:encoded><![CDATA[<p>自从入手 Kindle 3之后，iPod Touch<br>
-就移交给老婆了（或者应该说，因为老婆想玩 iPod<br>
-游戏，所以为了看书，又不想多花钱，所以才入手了 Kindle 3）。</p>
-<p>用了1年的 iPod Touch，主要感想如下：<br>
-1、听音乐不愧是 iPod<br>
-的老本行，如果你有购买正版音乐的习惯，又有苹果的电脑（因为 iTunes<br>
-实在太让人抓狂了），用来购买、管理、欣赏音乐很合适。<br>
-2、使用最多的应用是看书的 Stanza，有了 Kindle<br>
-之后基本上可以把它忘了。Instapaper 能够发到 Kindle 邮箱后也不需要在 iPod<br>
-上看 Instapaper 存档了。<br>
-3、其次就是浏览网页和上 Google Talk（通过免费版的 IM+）。<br>
-但屏幕太小看网页还是不舒服，后台挂 GT<br>
-时它的弹出消息机制又很烦人，总的来说还是多任务机制的大平板才能用得尽兴。<br>
-当好人修电脑的时候曾经靠 iPod<br>
-连无线网络查资料和改路由器设置，免去了用笔记本的麻烦。<br>
-4、其他的用途还有做笔记、记账。<br>
-但 iPod<br>
-的中文输入法不够好用，如果不是在电脑键盘上输入我都觉得会影响记录的时效性。<br>
-而且在不支持多任务的时候，在主任务和笔记本应用的任务之间来回切换很是伤害心灵，还会有时空错乱的幻觉，这个时候我会想要可以分屏操作的设备……<br>
-何况现在还随身携带小巧的纸质笔记本，打开 Evernote 的机会也就更少了。<br>
-5、都说 iPod<br>
-主要是娱乐游戏机，可是没有多少游戏能够让我长时间投入，手感、可玩性、可持续性、耗电等等都是不小的问题。</p>
-<p>几个桌面游戏和 Rogue/Nethack 类游戏的 iPod 版勉强还行（如果是 iPad<br>
-可能就好多了），什么移植大作、3D<br>
-大作，真不对我的胃口。（也许是因为硬件配合方面没有和所谓大作的期望水准保持一致，也许是对大作越来越挑剔？）</p>
-<p>而以怒鸟为代表的这类海量小游戏，还不够分量让我沉迷。管你降价还是免费，一天不到就索然无味有什么用？（可能我是审美疲劳了，比如在<br>
-PC 上早就玩过怒鸟类型的 Flash 游戏了）</p>
-<p>说了这么多 iPod 游戏的坏话打倒一片，主要目的是为了突出我强烈推荐的游戏：</p>
-<p>Sports Interactive 的 <a href="http://www.footballmanager.com/games?&amp;game_version=ios">Football Manager Handheld for iPhone/iPod<br>
-2011</a>，简称<br>
-FMHi2011</p>
-<p>虽然价格比一般的小游戏高多了，但作为足球迷、足球经营游戏爱好者，FMHi2011绝对值得拥有：<br>
-它不需要格斗、音乐打击类游戏的手感；<br>
-它简化了数据、界面、事件、画面和规则，不需要像巨无霸似的桌面电脑版本那样顾虑太多，战术设置选项又比<br>
-FMHi2010的多一些，可玩性、平衡性保持得不错（甚至对从 Championship<br>
-Manager 系列开始玩起的老玩家来说很亲切）；<br>
-它的内容丰富、变化多端、自由度高，可以让你长时间沉迷；<br>
-它不需要你时刻紧盯屏幕、绷紧神经，没有错过最佳操作时机的忧虑，不需要你有敏捷的反应和灵活的手指；<br>
-它相对其他大作来说省电多了，体积也不超过80MB。</p>
-<p>所以现在一从老婆那里拿回 iPod 我就抓紧时间玩一会儿 FMHi2011……</p>
-<p>至于缺点么：<br>
-价格不低，$9.99 USD/£6.99 GBP；<br>
-没有中文，不过界面常用单词中也并没有特别难的。</p>
 ]]></content:encoded>
     </item>
   </channel>

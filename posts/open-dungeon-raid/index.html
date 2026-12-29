@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Open Dungeon Raid @ 读写错误</title>
+<meta name="keywords" content="游戏, 重制">
+<meta name="description" content="多年前提到过Dungeon Raid这款手机游戏，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系">
+<meta name="author" content="calon">
+<link rel="canonical" href="https://ioerr.github.io/posts/open-dungeon-raid/">
+
+
+<link rel="stylesheet" href="/zhuque-fangsong.css">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lxgw-wenkai-screen-webfont/1.7.0/style.css" referrerpolicy="no-referrer" />
+<link crossorigin="anonymous" href="/assets/css/stylesheet.css" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://ioerr.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://ioerr.github.io/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://ioerr.github.io/favicon.png">
+<link rel="apple-touch-icon" href="https://ioerr.github.io/apple-touch-icon.png">
+<link rel="mask-icon" href="https://ioerr.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="https://ioerr.github.io/posts/open-dungeon-raid/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript><link rel="me" href="https://amber.pub/u/calon" />
+
+  
+  <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "ksxrty3n61");
+  </script>
+
+  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XJSTCE8ZC2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-XJSTCE8ZC2');
+  </script>
+  
+
+<meta property="og:title" content="Open Dungeon Raid" />
+<meta property="og:description" content="多年前提到过Dungeon Raid这款手机游戏，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ioerr.github.io/posts/open-dungeon-raid/" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-29T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-29T00:00:00+00:00" />
+
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Open Dungeon Raid"/>
+<meta name="twitter:description" content="多年前提到过Dungeon Raid这款手机游戏，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系"/>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "https://ioerr.github.io/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "Open Dungeon Raid",
+      "item": "https://ioerr.github.io/posts/open-dungeon-raid/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Open Dungeon Raid",
+  "name": "Open Dungeon Raid",
+  "description": "多年前提到过Dungeon Raid这款手机游戏，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系",
+  "keywords": [
+    "游戏", "重制"
+  ],
+  "articleBody": "多年前提到过Dungeon Raid这款手机游戏，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系统更新后再也无法正常运行，从此便销声匿迹，十分可惜。\n最近在TapTap Play上许愿时，想到了这个游戏，几天后就有网友做了一个游戏叫烛刃地牢。AI制作很快，但我估计这位朋友没有玩过原作，所以还是没有满足愿望。\n然后我又抱着试试看的心态，再找找有没有其他怀念这款游戏的人有尝试重制。结果还真找到了！\nOpen Dungeon Raid，从零开始重新制作的《地牢突袭/Dungeon Raid》（注意：使用的美术素材、音效和字体并未经原作者Alex Kuptsov许可)，刚发布才2个月。可以在浏览器和Android平台运行。但iOS平台无法上架也无法自己安装，就不要想了。\n我试着玩了几局，体验和原版基本差不多，只是有些界面元素和文字错乱。\n",
+  "wordCount" : "373",
+  "inLanguage": "en",
+  "datePublished": "2026-12-29T00:00:00Z",
+  "dateModified": "2026-12-29T00:00:00Z",
+  "author":{
+    "@type": "Person",
+    "name": "calon"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ioerr.github.io/posts/open-dungeon-raid/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "读写错误",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ioerr.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+
+<body class="" id="top">
+
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://ioerr.github.io/" accesskey="h" title="读写错误 (Alt + H)">读写错误</a>
+            <div class="logo-switches">
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://ioerr.github.io/archives/" title="archives">
+                    <span>archives</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://ioerr.github.io/categories/" title="categories">
+                    <span>categories</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://ioerr.github.io/index.xml" title="rss">
+                    <span>rss</span>
+                </a>
+            </li>
+            <li>
+                <a href="mailto:ioerr@duck.com" title="mail">
+                    <span>mail</span>
+                </a>
+            </li>
+            
+            
+            
+            <li>
+              <a href="javascript:;" id="toggleLink" class="ignore" onclick="toggleLang()">translate</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      Open Dungeon Raid
+    </h1>
+    <div class="post-meta"><span title='2026-12-29 00:00:00 +0000 UTC'>2026-12-29</span>
+
+</div>
+  </header> 
+
+  <div class="post-content"><p><a href="../dungeon-raid">多年前提到过Dungeon Raid这款手机游戏</a>，因为制作组Fireflame Games早已解散，原有的32位应用没有改造为64位，在移动端系统更新后再也无法正常运行，从此便销声匿迹，十分可惜。</p>
+<p>最近在<a href="https://play.taptap.com/">TapTap Play</a>上许愿时，想到了这个游戏，几天后就有<a href="https://play.taptap.com/@ou-968">网友</a>做了一个游戏叫<a href="https://play.taptap.com/p/v3rzzb-wickblade">烛刃地牢</a>。AI制作很快，但我估计这位朋友没有玩过原作，所以还是没有满足愿望。</p>
+<p>然后我又抱着试试看的心态，再找找有没有其他怀念这款游戏的人有尝试重制。结果还真找到了！</p>
+<p><a href="https://github.com/kaiyoti/open-dungeon-raid">Open Dungeon Raid</a>，从零开始重新制作的《地牢突袭/Dungeon Raid》（注意：使用的美术素材、音效和字体并未经原作者Alex Kuptsov许可)，刚发布才2个月。可以在<a href="https://kaiyoti.github.io/open-dungeon-raid/hd/">浏览器</a>和<a href="https://github.com/kaiyoti/open-dungeon-raid/releases/latest">Android平台</a>运行。但iOS平台无法上架也无法自己安装，就不要想了。</p>
+<p><img loading="lazy" src="https://iili.io/Hu6AnhgD.png" alt="Open Dungeon Raid"  />
+</p>
+<p>我试着玩了几局，体验和原版基本差不多，只是有些<a href="https://github.com/kaiyoti/open-dungeon-raid/issues/2">界面元素和文字错乱</a>。</p>
+
+
+  </div>
+
+  <div class="post-content">
+    
+  </div>
+  <footer class="post-footer">
+    <ul class="post-tags">
+      <li><a href="https://ioerr.github.io/tags/%E6%B8%B8%E6%88%8F/">游戏</a></li>
+      <li><a href="https://ioerr.github.io/tags/%E9%87%8D%E5%88%B6/">重制</a></li>
+      
+        
+          <a href="/categories/%E4%BA%92%E5%8A%A8%E5%A8%B1%E4%B9%90">互动娱乐</a>
+        
+      
+    </ul>
+  </footer>
+
+  <hr>
+  欢迎邮件联系 <a href="mailto:ioerr@duck.com">ioerr@duck.com</a><div class="post-footer">
+  <script src="https://giscus.app/client.js"
+      data-repo="ioerr/ioerr.github.io"
+      data-repo-id="MDEwOlJlcG9zaXRvcnk3ODcyMDY0Mg=="
+      data-category="General"
+      data-category-id="MDE4OkRpc2N1c3Npb25DYXRlZ29yeTMyOTM2MDQy"
+      data-mapping="pathname"
+      data-strict="1"
+      data-reactions-enabled="0"
+      data-emit-metadata="0"
+      data-input-position="bottom"
+      data-theme="light_protanopia"
+      data-lang="en"
+      data-loading="lazy"
+      crossorigin="anonymous"
+      async>
+  </script>
+</div>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="https://ioerr.github.io/">读写错误</a></span> · 
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+    <script src="/js/translate.js"></script>
+    <script>
+      translate.language.setLocal('chinese_simplified'); 
+      
+      
+      translate.listener.start(); 
+      
+      
+    </script>
+    <script>
+    function toggleLang() {
+      var el = document.getElementById('toggleLink');
+      if (el.dataset.lang === 'en') {
+        translate.reset();
+        el.textContent = 'english';
+        el.dataset.lang = 'zh';
+      } else {
+        translate.changeLanguage('english');
+        el.textContent = 'reset';
+        el.dataset.lang = 'en';
+      }
+    }
+    </script>
+    
+    <script src="/js/pangu.umd.min.js"></script>
+    <script>
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => pangu.autoSpacePage());
+      } else {
+        
+        pangu.autoSpacePage();
+      }
+    </script>
+
+    
+      <script type="text/javascript">
+      var sc_project=12868824; 
+      var sc_invisible=1; 
+      var sc_security="2b736cd7"; 
+      </script>
+      <script type="text/javascript"
+      src="https://www.statcounter.com/counter/counter.js"
+      async></script>
+      <noscript><div class="statcounter"><a title="Web Analytics"
+      href="https://statcounter.com/" target="_blank"><img
+      class="statcounter"
+      src="https://c.statcounter.com/12868824/0/2b736cd7/1/"
+      alt="Web Analytics"
+      referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+    
+    
+    
+    
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+</body>
+
+</html>
